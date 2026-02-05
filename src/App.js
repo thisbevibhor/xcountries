@@ -5,7 +5,7 @@ function App() {
     const [countries, setCountries] = useState([]);
 
     useEffect(() => {
-        fetch("https://xcountries-backend.labs.crio.do/all").then((res) => res.json()).then((data) => setCountries(data)).catch((err) => console.error(err));
+        fetch("https://xcountries-backend.labs.crio.do/all").then((res) => res.json()).then((data) => setCountries(data)).catch((err) => console.error("Error fetching data:", err));
     }, []);
 
     return(
